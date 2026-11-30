@@ -13,6 +13,7 @@ import org.springframework.amqp.core.Queue;
 import org.springframework.amqp.core.QueueBuilder;
 import org.springframework.amqp.rabbit.core.RabbitAdmin;
 import org.springframework.amqp.rabbit.core.RabbitTemplate;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import java.util.ArrayList;
@@ -35,6 +36,7 @@ public class RabbitAdminService {
     private final RabbitTemplate rabbitTemplate;
     private final PropiedadesAdministrador propiedades;
 
+    @Autowired
     public RabbitAdminService(RabbitAdmin rabbitAdmin, RabbitTemplate rabbitTemplate, PropiedadesAdministrador propiedades) {
         this.rabbitAdmin = rabbitAdmin;
         this.rabbitTemplate = rabbitTemplate;
